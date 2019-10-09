@@ -1,4 +1,3 @@
-# ACL
 The ACL page is used to control who can configure the relay via the webapp. 
 
 ## Search For a Character
