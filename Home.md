@@ -2,6 +2,8 @@
 
 Welcome to the Eve Watchman Wiki! Here you can find the documentation for the app. 
 
+# [Setting Up Config.ini](/1adog1/eve-watchman/wiki/Setting-Up-Config.ini)
+
 # Relay
 ## Quickstart Guide
 1. [Running the Relay](/1adog1/eve-watchman/wiki/Running-The-Relay)
